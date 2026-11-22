@@ -1,0 +1,66 @@
+{
+  "source": "2.5D_blurry_4_diffusion/exp/2026-11-18_locked_pair/sand_exposure",
+  "seed": 2026111807,
+  "images": {
+    "000001.png": {
+      "center_xy": [
+        184,
+        110
+      ],
+      "radii_xy": [
+        65,
+        37
+      ],
+      "sigma_px": 7.88,
+      "effective_photon_count": 1210
+    },
+    "000002.png": {
+      "center_xy": [
+        572,
+        142
+      ],
+      "radii_xy": [
+        93,
+        37
+      ],
+      "sigma_px": 5.21,
+      "effective_photon_count": 1283
+    },
+    "000003.png": {
+      "center_xy": [
+        600,
+        208
+      ],
+      "radii_xy": [
+        109,
+        48
+      ],
+      "sigma_px": 6.82,
+      "effective_photon_count": 1298
+    },
+    "000004.png": {
+      "center_xy": [
+        796,
+        34
+      ],
+      "radii_xy": [
+        105,
+        30
+      ],
+      "sigma_px": 7.02,
+      "effective_photon_count": 1351
+    },
+    "000005.png": {
+      "center_xy": [
+        789,
+        83
+      ],
+      "radii_xy": [
+        90,
+        45
+      ],
+      "sigma_px": 9.05,
+      "effective_photon_count": 718
+    }
+  }
+}
