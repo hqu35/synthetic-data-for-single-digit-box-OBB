@@ -11,3 +11,4 @@ diffusion_model_dataset/
 /3D_worker/exp/*
 !/3D_worker/exp/material_experiments/
 /2d_mask/exp/
+/2.5D_blurry_4_diffusion/graphics_300/annotations_image_edge_pitch.json
